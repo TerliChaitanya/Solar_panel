@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+binary_dataset/
+multi_class_dataset_chaitanya/
+results/
+*.pth
+*.pt
+*.keras
+*.h5
+*.pdf
+*.html
+/Untitled.ipynb
+/new_*_binary_classification.ipynb
+/notebooks/launch_vgg16_notebook.bat
